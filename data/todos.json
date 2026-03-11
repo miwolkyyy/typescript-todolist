@@ -1,0 +1,17 @@
+{
+  "task": [
+    {
+      "task": "dia2",
+      "id": "1b858745-d941-44ef-a510-5d1a446dd81d"
+    },
+    {
+      "id": "6b6e0ecb-277e-454b-ba3b-4d276178402e",
+      "task": "siapa"
+    },
+    {
+      "id": "77fb8374-f00a-4b8a-836f-f8c95fde103a",
+      "task": "lu"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
